@@ -114,6 +114,7 @@ Requirements
 
 Bugs
 ~~~~
+- Fix ``ValueError: could not broadcast input array`` when a filter-bank paradigm such as :class:`~moabb.paradigms.FilterBankLeftRightImagery` uses ``match_all`` with ``channel_merge_strategy="union"`` (by `ptlnextdoor`_).
 - Skip recordings shorter than one window in :class:`~moabb.paradigms.FixedIntervalWindowsProcessing` instead of raising ``TypeError: object of type 'NoneType' has no len()``.
 - Fix :class:`moabb.paradigms.MotorImagery` raising ``TypeError`` when ``events`` is given without ``n_classes``, and keeping the class count of the first dataset when later datasets have a different number of classes.
 - Fix :class:`moabb.datasets.compound_dataset.CompoundDataset` labelling trials with the first dataset's event names, which silently swapped labels or raised ``KeyError`` when datasets use different trigger codes (by `ptlnextdoor`_).
